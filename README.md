@@ -26,8 +26,7 @@ Stipend is an x402 facilitator built around that question.
 
 ## Try it
 
-Open the [live demo](https://demo-production-1f9e.up.railway.app) and press
-**Pay**. A hosted agent holding USDC and **zero SOL** pays 0.001 USDC for an
+Run the Docker image, and press **Pay**. A hosted agent holding USDC and **zero SOL** pays 0.001 USDC for an
 on-chain token safety check. The facilitator covers the transaction fee.
 
 Then press it three more times. The spend window fills, the button

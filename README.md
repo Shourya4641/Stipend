@@ -4,9 +4,6 @@
 
 Encode Solana Hackathon 2026 — Best Use of x402
 
-🔗 **Live demo:** https://demo-production-1f9e.up.railway.app
-Click one button. No wallet, no faucet, no CLI.
-
 ---
 
 ## The problem
